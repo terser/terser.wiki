@@ -11,3 +11,5 @@
 - See Screenshot For Configuration
 ![Configuration 1](https://i.ibb.co/0YRZNj7/Screenshot-2.png)
 ![Detailed Arguments](https://i.ibb.co/TtHPZJg/Screenshot-3.png)
+
+[Source](https://www.webmanajemen.com/2021/05/compress-es6-on-intellij-idea.html)
