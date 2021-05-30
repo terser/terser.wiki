@@ -10,3 +10,4 @@
 - - Output Path To Refresh: `$FileNameWithoutExtension$.min.js`
 - See Screenshot For Configuration
 ![Configuration 1](https://i.ibb.co/0YRZNj7/Screenshot-2.png)
+![Detailed Arguments](https://i.ibb.co/TtHPZJg/Screenshot-3.png)
